@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://liuning0820.github.io/rss-reader/index.html</id>
     <title>RSS Feed Reader</title>
-    <updated>2026-11-30T06:08:44.924Z</updated>
+    <updated>2026-11-30T20:48:15.264Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://liuning0820.github.io/rss-reader/index.html"/>
     <link rel="self" href="https://liuning0820.github.io/rss-reader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI]]></title>
+        <id>540dba46045344eff31cc9473cc6f6f34abb6aae</id>
+        <link href="https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/"/>
+        <updated>2026-11-30T18:55:54.000Z</updated>
+        <summary type="html"><![CDATA[In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.]]></summary>
+        <author>
+            <name>Shukhrat Khodjaev</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[SRE Weekly Issue #545]]></title>
         <id>https://sreweekly.com/?p=1855</id>

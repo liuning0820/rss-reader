@@ -3,7 +3,7 @@
     {
       "title": "Chris Swan's Weblog",
       "feedUrl": "https://blog.thestateofme.com/feed/",
-      "siteUrl": "https://blog.thestateofme.com",
+      "siteUrl": "http://blog.thestateofme.com",
       "articles": [
         {
           "id": "https://blog.thestateofme.com/?p=7114",
@@ -52,6 +52,16 @@
       "feedUrl": "http://sreweekly.com/feed/",
       "siteUrl": "https://sreweekly.com",
       "articles": [
+        {
+          "id": "https://sreweekly.com/?p=1855",
+          "author": "lex",
+          "description": "View on sreweekly.com A message from our sponsor, incident.io: Your agent is only as useful as the tools it can reach, and only as safe as the limits you set. Join incident.io’s engineering team for an Extensions showcase. We’ll build a skill live, watch it run, and safely deploy. Register Now → Precautionary incidents give […]",
+          "link": "https://sreweekly.com/sre-weekly-issue-545/",
+          "publishedOn": "2026-11-30T03:33:49.000Z",
+          "wordCount": 1076,
+          "title": "SRE Weekly Issue #545",
+          "imageUrl": null
+        },
         {
           "id": "https://sreweekly.com/?p=1846",
           "author": "lex",

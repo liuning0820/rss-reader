@@ -1305,56 +1305,6 @@
           "wordCount": 45738,
           "title": "How Amazon Marketplace evaluates content quality with Amazon SageMaker AI",
           "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/10/30/ML-20598-featured-image.png"
-        },
-        {
-          "id": "af187d4dcc140f40d628b5b7a009df4d46179afa",
-          "author": "Sungyeon Kim",
-          "description": "Some agent-evaluation questions are narrow and repeatable, and decision models answer exactly that kind of question. This post shows how to connect two decision models, Jev and Strands Decider, to Amazon Bedrock AgentCore Evaluations through code-based evaluators, and how to validate a decision-model check before you gate a release on it.",
-          "link": "https://aws.amazon.com/blogs/machine-learning/use-decision-models-with-amazon-bedrock-agentcore-evaluations/",
-          "publishedOn": "2026-11-04T18:46:36.000Z",
-          "wordCount": 45060,
-          "title": "Use decision models with Amazon Bedrock AgentCore Evaluations",
-          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/04/ML-22136-featured-image.png"
-        },
-        {
-          "id": "9c5c128f7a31e5e43f3eafba7ef1c3537f53e875",
-          "author": "Steve Vinsik",
-          "description": "Smart Approvals in Amazon Quick reviews eligible agent actions within your existing controls, reducing unnecessary approval prompts while keeping consequential decisions with a person. See how policy sets the boundary, how a classifier reviews actions, and how AWS CloudTrail and Amazon CloudWatch Logs support audit.",
-          "link": "https://aws.amazon.com/blogs/machine-learning/smart-approvals-in-amazon-quick-human-oversight-where-it-matters/",
-          "publishedOn": "2026-11-04T16:33:03.000Z",
-          "wordCount": 43439,
-          "title": "Smart Approvals in Amazon Quick: Human oversight where it matters",
-          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/04/ML-22232-featured-image-1.png"
-        },
-        {
-          "id": "f002aac1d7eda07b2b65eb10ab1188bfa0625420",
-          "author": "Yoonseo Kim",
-          "description": "In production AI agents, context management is the real bottleneck. This post presents a four-layer context engineering framework (architecture, prompts, file-based tools, and verification agents), implemented in working code from Deep Insight, an open source multi-agent data analysis solution on the Strands Agents SDK and Amazon Bedrock AgentCore.",
-          "link": "https://aws.amazon.com/blogs/machine-learning/four-layers-of-context-engineering-for-production-ai-agents-how-deep-insight-applies-them-in-working-code/",
-          "publishedOn": "2026-11-04T16:30:40.000Z",
-          "wordCount": 46064,
-          "title": "Four layers of context engineering for production AI agents: How Deep Insight applies them in working code",
-          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/10/22/ML-21082-featured-image.png"
-        },
-        {
-          "id": "ec8f216d6e33b15ef288b415453d9a3caa46a158",
-          "author": "Bhagyashree Chandak",
-          "description": "This post explores how Indegene built a production-grade, LLM-powered Data Quality Agent in its NEXT Unified Data Platform on AWS. The agent generates context-aware data quality rules, validates them, and produces ready-to-run SQL and Python under human-in-the-loop governance, helping life sciences organizations scale enterprise data quality.",
-          "link": "https://aws.amazon.com/blogs/machine-learning/how-indegene-is-modernizing-and-scaling-enterprise-data-quality-in-life-sciences/",
-          "publishedOn": "2026-11-04T16:25:57.000Z",
-          "wordCount": 46416,
-          "title": "How Indegene is modernizing and scaling enterprise data quality in life sciences",
-          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/10/27/ML-21740-featured-image.png"
-        },
-        {
-          "id": "86f7643574ae8df6cc5e69fb4f2fae28796c9da8",
-          "author": "Jin Tiong Lim",
-          "description": "U Mobile, Malaysia's newest 5G network provider, built AiDaH, an agentic AI operations platform on Amazon Bedrock AgentCore that moves beyond AI assistance to autonomous action across telco operations. Nine months after production launch, AiDaH handles over 150 operational scenarios across six divisions, cutting trouble tickets by up to 84.5%.",
-          "link": "https://aws.amazon.com/blogs/machine-learning/how-u-mobile-built-agentic-telco-operations-with-amazon-bedrock-agentcore/",
-          "publishedOn": "2026-11-04T16:23:33.000Z",
-          "wordCount": 45714,
-          "title": "How U Mobile built agentic telco operations with Amazon Bedrock AgentCore",
-          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/02/ML-21904-featured-image.png"
         }
       ]
     }

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://liuning0820.github.io/rss-reader/index.html</id>
     <title>RSS Feed Reader</title>
-    <updated>2026-12-03T14:26:22.054Z</updated>
+    <updated>2026-12-04T08:51:00.203Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://liuning0820.github.io/rss-reader/index.html"/>
     <link rel="self" href="https://liuning0820.github.io/rss-reader/feed.atom"/>
@@ -1244,56 +1244,6 @@
         <summary type="html"><![CDATA[Pupdate The month started out unusually warm and dry, so we got in some good long walks before the paths turn muddy. By the end of the month their coats were back in use, as it had got cold and wet :( Rachel Parris We’ve been fans of Rachel Parris since first seeing her in […]]]></summary>
         <author>
             <name>Chris Swan</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Use decision models with Amazon Bedrock AgentCore Evaluations]]></title>
-        <id>af187d4dcc140f40d628b5b7a009df4d46179afa</id>
-        <link href="https://aws.amazon.com/blogs/machine-learning/use-decision-models-with-amazon-bedrock-agentcore-evaluations/"/>
-        <updated>2026-11-04T18:46:36.000Z</updated>
-        <summary type="html"><![CDATA[Some agent-evaluation questions are narrow and repeatable, and decision models answer exactly that kind of question. This post shows how to connect two decision models, Jev and Strands Decider, to Amazon Bedrock AgentCore Evaluations through code-based evaluators, and how to validate a decision-model check before you gate a release on it.]]></summary>
-        <author>
-            <name>Sungyeon Kim</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Smart Approvals in Amazon Quick: Human oversight where it matters]]></title>
-        <id>9c5c128f7a31e5e43f3eafba7ef1c3537f53e875</id>
-        <link href="https://aws.amazon.com/blogs/machine-learning/smart-approvals-in-amazon-quick-human-oversight-where-it-matters/"/>
-        <updated>2026-11-04T16:33:03.000Z</updated>
-        <summary type="html"><![CDATA[Smart Approvals in Amazon Quick reviews eligible agent actions within your existing controls, reducing unnecessary approval prompts while keeping consequential decisions with a person. See how policy sets the boundary, how a classifier reviews actions, and how AWS CloudTrail and Amazon CloudWatch Logs support audit.]]></summary>
-        <author>
-            <name>Steve Vinsik</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Four layers of context engineering for production AI agents: How Deep Insight applies them in working code]]></title>
-        <id>f002aac1d7eda07b2b65eb10ab1188bfa0625420</id>
-        <link href="https://aws.amazon.com/blogs/machine-learning/four-layers-of-context-engineering-for-production-ai-agents-how-deep-insight-applies-them-in-working-code/"/>
-        <updated>2026-11-04T16:30:40.000Z</updated>
-        <summary type="html"><![CDATA[In production AI agents, context management is the real bottleneck. This post presents a four-layer context engineering framework (architecture, prompts, file-based tools, and verification agents), implemented in working code from Deep Insight, an open source multi-agent data analysis solution on the Strands Agents SDK and Amazon Bedrock AgentCore.]]></summary>
-        <author>
-            <name>Yoonseo Kim</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Indegene is modernizing and scaling enterprise data quality in life sciences]]></title>
-        <id>ec8f216d6e33b15ef288b415453d9a3caa46a158</id>
-        <link href="https://aws.amazon.com/blogs/machine-learning/how-indegene-is-modernizing-and-scaling-enterprise-data-quality-in-life-sciences/"/>
-        <updated>2026-11-04T16:25:57.000Z</updated>
-        <summary type="html"><![CDATA[This post explores how Indegene built a production-grade, LLM-powered Data Quality Agent in its NEXT Unified Data Platform on AWS. The agent generates context-aware data quality rules, validates them, and produces ready-to-run SQL and Python under human-in-the-loop governance, helping life sciences organizations scale enterprise data quality.]]></summary>
-        <author>
-            <name>Bhagyashree Chandak</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How U Mobile built agentic telco operations with Amazon Bedrock AgentCore]]></title>
-        <id>86f7643574ae8df6cc5e69fb4f2fae28796c9da8</id>
-        <link href="https://aws.amazon.com/blogs/machine-learning/how-u-mobile-built-agentic-telco-operations-with-amazon-bedrock-agentcore/"/>
-        <updated>2026-11-04T16:23:33.000Z</updated>
-        <summary type="html"><![CDATA[U Mobile, Malaysia's newest 5G network provider, built AiDaH, an agentic AI operations platform on Amazon Bedrock AgentCore that moves beyond AI assistance to autonomous action across telco operations. Nine months after production launch, AiDaH handles over 150 operational scenarios across six divisions, cutting trouble tickets by up to 84.5%.]]></summary>
-        <author>
-            <name>Jin Tiong Lim</name>
         </author>
     </entry>
 </feed>

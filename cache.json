@@ -3,7 +3,7 @@
     {
       "title": "Chris Swan's Weblog",
       "feedUrl": "https://blog.thestateofme.com/feed/",
-      "siteUrl": "http://blog.thestateofme.com",
+      "siteUrl": "https://blog.thestateofme.com",
       "articles": [
         {
           "id": "https://blog.thestateofme.com/?p=7114",
@@ -24,26 +24,6 @@
           "wordCount": 3264,
           "title": "Domain delegation for ACME TLS certificate DNS-01 challenges",
           "imageUrl": "https://s0.wp.com/i/blank.jpg?m=1383295312i"
-        },
-        {
-          "id": "https://blog.thestateofme.com/?p=7097",
-          "author": "Chris Swan",
-          "description": "Pupdate The month started out unusually warm and dry, so we got in some good long walks before the paths turn muddy. By the end of the month their coats were back in use, as it had got cold and wet :( Rachel Parris We’ve been fans of Rachel Parris since first seeing her in […]",
-          "link": "http://blog.thestateofme.com/2026/11/05/october-2026/",
-          "publishedOn": "2026-11-05T12:50:29.000Z",
-          "wordCount": 3652,
-          "title": "October 2026",
-          "imageUrl": "https://blog.thestateofme.com/wp-content/uploads/2026/11/pups_202610.jpg"
-        },
-        {
-          "id": "http://blog.thestateofme.com/?p=7097",
-          "author": "Chris Swan",
-          "description": "Pupdate The month started out unusually warm and dry, so we got in some good long walks before the paths turn muddy. By the end of the month their coats were back in use, as it had got cold and wet :( Rachel Parris We’ve been fans of Rachel Parris since first seeing her in […]",
-          "link": "https://blog.thestateofme.com/2026/11/05/october-2026/",
-          "publishedOn": "2026-11-05T12:50:29.000Z",
-          "wordCount": 3650,
-          "title": "October 2026",
-          "imageUrl": "https://blog.thestateofme.com/wp-content/uploads/2026/11/pups_202610.jpg"
         }
       ]
     },

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://liuning0820.github.io/rss-reader/index.html</id>
     <title>RSS Feed Reader</title>
-    <updated>2026-12-04T18:42:14.853Z</updated>
+    <updated>2026-12-05T02:13:47.392Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://liuning0820.github.io/rss-reader/index.html"/>
     <link rel="self" href="https://liuning0820.github.io/rss-reader/feed.atom"/>
@@ -1234,26 +1234,6 @@
         <summary type="html"><![CDATA[Learn how Amazon Marketplace evaluates A+ Content quality at scale on Amazon SageMaker AI by rendering each product page as a single snapshot, scoring it with a vision-language model fused with OCR readability signals in a CatBoost classifier, and using SHAP to turn each decision into prioritized, actionable recommendations for selling partners.]]></summary>
         <author>
             <name>James Kim</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[October 2026]]></title>
-        <id>https://blog.thestateofme.com/?p=7097</id>
-        <link href="http://blog.thestateofme.com/2026/11/05/october-2026/"/>
-        <updated>2026-11-05T12:50:29.000Z</updated>
-        <summary type="html"><![CDATA[Pupdate The month started out unusually warm and dry, so we got in some good long walks before the paths turn muddy. By the end of the month their coats were back in use, as it had got cold and wet :( Rachel Parris We’ve been fans of Rachel Parris since first seeing her in […]]]></summary>
-        <author>
-            <name>Chris Swan</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[October 2026]]></title>
-        <id>http://blog.thestateofme.com/?p=7097</id>
-        <link href="https://blog.thestateofme.com/2026/11/05/october-2026/"/>
-        <updated>2026-11-05T12:50:29.000Z</updated>
-        <summary type="html"><![CDATA[Pupdate The month started out unusually warm and dry, so we got in some good long walks before the paths turn muddy. By the end of the month their coats were back in use, as it had got cold and wet :( Rachel Parris We’ve been fans of Rachel Parris since first seeing her in […]]]></summary>
-        <author>
-            <name>Chris Swan</name>
         </author>
     </entry>
 </feed>

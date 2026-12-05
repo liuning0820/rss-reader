@@ -3,8 +3,18 @@
     {
       "title": "Chris Swan's Weblog",
       "feedUrl": "https://blog.thestateofme.com/feed/",
-      "siteUrl": "http://blog.thestateofme.com",
+      "siteUrl": "https://blog.thestateofme.com",
       "articles": [
+        {
+          "id": "http://blog.thestateofme.com/?p=7128",
+          "author": "Chris Swan",
+          "description": "Pupdate It’s been pretty dry, but the back end of the month has been cold, so the boys have been wearing their (new) coats a lot. Cross trainer bother A few weeks back I’d noticed my Horizon Andes 7i making funny noises, which I tracked down to a broken rubber strip that was relatively easily […]",
+          "link": "https://blog.thestateofme.com/2026/12/05/november-2026/",
+          "publishedOn": "2026-12-05T14:09:36.000Z",
+          "wordCount": 3863,
+          "title": "November 2026",
+          "imageUrl": "https://blog.thestateofme.com/wp-content/uploads/2026/11/pups_202611.jpg"
+        },
         {
           "id": "https://blog.thestateofme.com/?p=7114",
           "author": "Chris Swan",

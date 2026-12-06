@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://liuning0820.github.io/rss-reader/index.html</id>
     <title>RSS Feed Reader</title>
-    <updated>2026-12-05T21:42:10.369Z</updated>
+    <updated>2026-12-06T02:57:26.537Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://liuning0820.github.io/rss-reader/index.html"/>
     <link rel="self" href="https://liuning0820.github.io/rss-reader/feed.atom"/>
@@ -1204,26 +1204,6 @@
         <summary type="html"><![CDATA[Run Claude Code as a remote agent on Amazon Bedrock AgentCore. Each coding task runs in its own isolated session in your AWS account, every model call goes through Amazon Bedrock, and the result comes back as a GitHub pull request you review and merge.]]></summary>
         <author>
             <name>Andrew (Qingjie) Ren</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Domain delegation for ACME TLS certificate DNS-01 challenges]]></title>
-        <id>https://blog.thestateofme.com/?p=7114</id>
-        <link href="http://blog.thestateofme.com/2026/11/06/domain-delegation-for-acme-tls-certificate-dns-01-challenges/"/>
-        <updated>2026-11-06T11:45:47.000Z</updated>
-        <summary type="html"><![CDATA[TL;DR The DNS you’re using for a given domain may not have a suitable API for automating DNS-01 challenges, but that can be worked around by delegating to a sub domain (say acme.example.com) hosted somewhere that has a decent API. Background I was recently setting up some new services that would need TLS certificates. One […]]]></summary>
-        <author>
-            <name>Chris Swan</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Domain delegation for ACME TLS certificate DNS-01 challenges]]></title>
-        <id>http://blog.thestateofme.com/?p=7114</id>
-        <link href="https://blog.thestateofme.com/2026/11/06/domain-delegation-for-acme-tls-certificate-dns-01-challenges/"/>
-        <updated>2026-11-06T11:45:47.000Z</updated>
-        <summary type="html"><![CDATA[TL;DR The DNS you’re using for a given domain may not have a suitable API for automating DNS-01 challenges, but that can be worked around by delegating to a sub domain (say acme.example.com) hosted somewhere that has a decent API. Background I was recently setting up some new services that would need TLS certificates. One […]]]></summary>
-        <author>
-            <name>Chris Swan</name>
         </author>
     </entry>
 </feed>

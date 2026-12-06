@@ -14,26 +14,6 @@
           "wordCount": 3863,
           "title": "November 2026",
           "imageUrl": "https://blog.thestateofme.com/wp-content/uploads/2026/11/pups_202611.jpg"
-        },
-        {
-          "id": "https://blog.thestateofme.com/?p=7114",
-          "author": "Chris Swan",
-          "description": "TL;DR The DNS you’re using for a given domain may not have a suitable API for automating DNS-01 challenges, but that can be worked around by delegating to a sub domain (say acme.example.com) hosted somewhere that has a decent API. Background I was recently setting up some new services that would need TLS certificates. One […]",
-          "link": "http://blog.thestateofme.com/2026/11/06/domain-delegation-for-acme-tls-certificate-dns-01-challenges/",
-          "publishedOn": "2026-11-06T11:45:47.000Z",
-          "wordCount": 3264,
-          "title": "Domain delegation for ACME TLS certificate DNS-01 challenges",
-          "imageUrl": "https://s0.wp.com/i/blank.jpg?m=1383295312i"
-        },
-        {
-          "id": "http://blog.thestateofme.com/?p=7114",
-          "author": "Chris Swan",
-          "description": "TL;DR The DNS you’re using for a given domain may not have a suitable API for automating DNS-01 challenges, but that can be worked around by delegating to a sub domain (say acme.example.com) hosted somewhere that has a decent API. Background I was recently setting up some new services that would need TLS certificates. One […]",
-          "link": "https://blog.thestateofme.com/2026/11/06/domain-delegation-for-acme-tls-certificate-dns-01-challenges/",
-          "publishedOn": "2026-11-06T11:45:47.000Z",
-          "wordCount": 3264,
-          "title": "Domain delegation for ACME TLS certificate DNS-01 challenges",
-          "imageUrl": "https://s0.wp.com/i/blank.jpg?m=1383295312i"
         }
       ]
     },

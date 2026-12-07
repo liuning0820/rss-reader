@@ -23,6 +23,16 @@
       "siteUrl": "https://sreweekly.com",
       "articles": [
         {
+          "id": "https://sreweekly.com/?p=1859",
+          "author": "lex",
+          "description": "View on sreweekly.com A message from our sponsor, JAMS Software: Atlassian ends Opsgenie support on April 5, 2027. Run JAMS Incident Management next to Opsgenie and confirm every page lands before you switch: voice, SMS, push, email, Slack, and Teams escalation until someone acknowledges every feature free for 14 days, no credit card ☞ Start […]",
+          "link": "https://sreweekly.com/sre-weekly-issue-546/",
+          "publishedOn": "2026-12-07T04:58:33.000Z",
+          "wordCount": 1149,
+          "title": "SRE Weekly Issue #546",
+          "imageUrl": null
+        },
+        {
           "id": "https://sreweekly.com/?p=1855",
           "author": "lex",
           "description": "View on sreweekly.com A message from our sponsor, incident.io: Your agent is only as useful as the tools it can reach, and only as safe as the limits you set. Join incident.io’s engineering team for an Extensions showcase. We’ll build a skill live, watch it run, and safely deploy. Register Now → Precautionary incidents give […]",

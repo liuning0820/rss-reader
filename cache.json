@@ -87,6 +87,31 @@
       "siteUrl": "https://aws.amazon.com/blogs/machine-learning/",
       "articles": [
         {
+          "id": "129951ed9999fb03ecd3cd7cec838531ebf111fc",
+          "author": "Madhu Samhitha Vangara",
+          "description": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchase in the same conversation.",
+          "link": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+          "publishedOn": "2026-12-09T17:59:42.000Z",
+          "wordCount": 50362,
+          "title": "Enable safe agentic payments through your agent with AgentCore payments",
+          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/08/ML-22380-featured-image.png"
+        },
+        {
+          "id": "47980a944781f144d25d6be462e45e4684d23192",
+          "author": "Preethi C N",
+          "description": "AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can build shopping agents that complete a sale inside a chat window, with Stripe, PayPal, and Amazon Pay at launch, while the buyer approves every charge.",
+          "link": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+          "publishedOn": "2026-12-09T17:59:36.000Z",
+          "wordCount": 46923,
+          "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+          "enclosure": {
+            "length": "180692",
+            "type": "video/mp4",
+            "url": "https://d2908q01vomqb2.cloudfront.net/artifacts/DBSBlogs/ml-22512/Final+AC+payments+workflow.mp4"
+          },
+          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/ML-22512-featured-image-1121x630.png"
+        },
+        {
           "id": "420afc335a9f1c87c758ce88561028b50c671543",
           "author": "Fabian Güra",
           "description": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwell speedup over Hopper from 1.6x to 2.1x.",
@@ -1320,36 +1345,6 @@
           "wordCount": 44143,
           "title": "The agent evaluation playbook: Built-in, DeepEval, and AutoEval on Amazon Bedrock AgentCore Evaluations",
           "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/10/ML-21893-featured-image.png"
-        },
-        {
-          "id": "090c81c3e9be757b6ab9880edbbf523fcf740c59",
-          "author": "Kushal Mangtani",
-          "description": "Learn how Trovata built autonomous treasury agents on Amazon Bedrock and Amazon Bedrock AgentCore, using an RBAC-secured architecture for bank-branded AI deployment and agentic workflows that move corporate treasury from manual operations to real-time decision-making at enterprise scale.",
-          "link": "https://aws.amazon.com/blogs/machine-learning/autonomous-treasury-agents-how-trovata-built-an-ai-native-solution-on-amazon-bedrock-and-agentcore/",
-          "publishedOn": "2026-11-10T18:11:08.000Z",
-          "wordCount": 43806,
-          "title": "Autonomous treasury agents: How Trovata built an AI-native solution on Amazon Bedrock and AgentCore",
-          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/10/ML-22181-featured-image.png"
-        },
-        {
-          "id": "78fec7a3d16c37b034f25f58b80fa621d5222843",
-          "author": "Varun Valsan",
-          "description": "Tata Consultancy Services (TCS) built an agentic test orchestrator on Amazon Bedrock AgentCore that turns requirements into executable, governed tests for its Banking, Financial Services, and Insurance (BFSI) clients. Learn how specialized agents, per-tenant isolation, and workload-aware execution cut testing effort by 88% in an internal benchmark.",
-          "link": "https://aws.amazon.com/blogs/machine-learning/how-tcs-built-an-agentic-test-orchestrator-with-amazon-bedrock-agentcore/",
-          "publishedOn": "2026-11-10T16:59:43.000Z",
-          "wordCount": 44323,
-          "title": "How TCS built an agentic test orchestrator with Amazon Bedrock AgentCore",
-          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/06/ML-20381-featured-image.png"
-        },
-        {
-          "id": "fcb44d913a26d1a7b901b41bae672561748f42ff",
-          "author": "Steph Gooch",
-          "description": "Running Amazon Bedrock across many accounts shows you the bill but not what happened inside each call. This post builds a centralized observability data lake that aggregates Bedrock invocation logs from every linked account into one queryable table, so you can see prompts, token counts, model choice, and per-invocation cost across your organization.",
-          "link": "https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-tokenomics-data-lake/",
-          "publishedOn": "2026-11-10T16:56:36.000Z",
-          "wordCount": 44360,
-          "title": "Amazon Bedrock tokenomics data lake",
-          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/06/ML-21645-featured-image.png"
         }
       ]
     }

@@ -87,6 +87,16 @@
       "siteUrl": "https://aws.amazon.com/blogs/machine-learning/",
       "articles": [
         {
+          "id": "4183c18dd958b3ac19109fa4bc1ac709ee30d22c",
+          "author": "Dani Mitchell",
+          "description": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.",
+          "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+          "publishedOn": "2026-12-11T16:12:47.000Z",
+          "wordCount": 48309,
+          "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-featured-image-1121x630.png"
+        },
+        {
           "id": "9435a958941e52481e10ed56d17c7bbee376e53b",
           "author": "Ty Borrell",
           "description": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, and Amazon Bedrock AgentCore, with the multi-tenant security and observability behind it.",
@@ -1255,146 +1265,6 @@
           "wordCount": 45100,
           "title": "From prototype to production: Engineering agents with Agent DLC",
           "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/10/ML-22085-featured-image-1.png"
-        },
-        {
-          "id": "52b0b0c3b44c826025ca35a812f53a3760ac1789",
-          "author": "Viquar Khan",
-          "description": "Learn how Java developers can build production-ready autonomous AI agents using Amazon Bedrock and Spring AI. This post walks through tool calling, conversation memory, resilience patterns, and multi-agent orchestration, then deploys the agent to AWS with Amazon Bedrock AgentCore.",
-          "link": "https://aws.amazon.com/blogs/machine-learning/build-autonomous-ai-agents-with-amazon-bedrock-and-spring-ai/",
-          "publishedOn": "2026-11-12T01:18:23.000Z",
-          "wordCount": 46238,
-          "title": "Build autonomous AI agents with Amazon Bedrock and Spring AI",
-          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/11/ML-20629-featured-image.png"
-        },
-        {
-          "id": "faefdbed0491df7ffbfea5b7e93f3979e26376c0",
-          "author": "Shivi Bhatia",
-          "description": "A practical guide for enterprises rolling out OpenAI Codex to developers on AWS, with Amazon Bedrock as the model backend, covering the access, governance, and cost decisions that platform, security, and finance teams need to align on.",
-          "link": "https://aws.amazon.com/blogs/machine-learning/openai-codex-on-amazon-bedrock/",
-          "publishedOn": "2026-11-11T23:35:47.000Z",
-          "wordCount": 44911,
-          "title": "OpenAI Codex on Amazon Bedrock",
-          "enclosure": {
-            "length": "1149533",
-            "type": "video/mp4",
-            "url": "https://d2908q01vomqb2.cloudfront.net/artifacts/DBSBlogs/ML-21633/OpenAI_Codex_on_Bedrock_Pilot_Walkthrough.mp4"
-          },
-          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/10/ML-21633-featured-image.png"
-        },
-        {
-          "id": "e385fb30922b28f568762a23f0c6b0abe2c192d9",
-          "author": "Ferhat Erata",
-          "description": "A textual diff of two formal policies flags every cosmetic change and hides the one that alters behavior. This post shows how to compute a symbolic, deterministic semantic diff with an open-source anti-unification engine, so reviewers see only the genuine disagreements between two candidate authorization policies.",
-          "link": "https://aws.amazon.com/blogs/machine-learning/semantic-diffing-of-formal-policies-with-anti-unification/",
-          "publishedOn": "2026-11-11T23:33:03.000Z",
-          "wordCount": 47487,
-          "title": "Semantic diffing of formal policies with anti-unification",
-          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/10/19/ML-21875-featured-image.png"
-        },
-        {
-          "id": "843b103fd6b2a85ee84c6248187646fe49551f31",
-          "author": "Siddharth Senger",
-          "description": "Silent data corruption is a GPU fault that returns wrong but plausible numbers with no error, quietly poisoning distributed training. This post adds three checks to a PyTorch DDP loop to detect it, localize the faulty node on Amazon SageMaker HyperPod, and hand the node to automatic recovery for replacement.",
-          "link": "https://aws.amazon.com/blogs/machine-learning/detecting-and-recovering-from-silent-data-corruption-on-amazon-sagemaker-hyperpod/",
-          "publishedOn": "2026-11-11T23:30:03.000Z",
-          "wordCount": 49432,
-          "title": "Detecting and recovering from silent data corruption on Amazon SageMaker HyperPod",
-          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/03/ML-21841-featured-image.png"
-        },
-        {
-          "id": "811b8dfa171613df698db45e0ea693304815500b",
-          "author": "Shubham Divekar",
-          "description": "Today we're announcing the Web Search API on Amazon Bedrock AgentCore: your own code can search the web with a single signed API call, with no gateway and no resources to create. Call it from the AWS SDKs or the AWS CLI and use it in applications, agent loops, and data pipelines.",
-          "link": "https://aws.amazon.com/blogs/machine-learning/introducing-the-web-search-api-on-amazon-bedrock-agentcore/",
-          "publishedOn": "2026-11-11T23:13:16.000Z",
-          "wordCount": 45111,
-          "title": "Introducing the Web Search API on Amazon Bedrock AgentCore",
-          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/11/ML-22165-featured-image.png"
-        },
-        {
-          "id": "3f4d5141e9f40cbc6421464d50f65cb07b20edb9",
-          "author": "Tymofii Kryvtsun",
-          "description": "A recap of the major Amazon Bedrock, Amazon Bedrock AgentCore, and Strands updates from October 2026: new models to match each task, updates that keep agents available and grounded, and clearer cost reporting for AI builders.",
-          "link": "https://aws.amazon.com/blogs/machine-learning/icymi-what-landed-for-ai-builders-in-october-2026/",
-          "publishedOn": "2026-11-11T22:26:40.000Z",
-          "wordCount": 43764,
-          "title": "ICYMI: What landed for AI builders in October 2026",
-          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/10/ML-22436-featured-image.png"
-        },
-        {
-          "id": "b338f8a43166a0bd154498911d8a00e6632a53b4",
-          "author": "Markus Adhiwiyogo",
-          "description": "AWS re:Invent 2026 includes more than 140 AI/ML track sessions. This attendee's guide helps you find the breakouts, chalk talks, workshops, and builders' sessions that fit your role and goals, spanning AI chips, models and inference, agents, agent trust, and sustainability, so you can build a smarter re:Invent schedule.",
-          "link": "https://aws.amazon.com/blogs/machine-learning/the-attendees-guide-to-the-aws-reinvent-2026-ai-ml-track/",
-          "publishedOn": "2026-11-11T21:05:59.000Z",
-          "wordCount": 46731,
-          "title": "The attendee’s guide to the AWS re:Invent 2026 AI/ML track",
-          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/10/ML-22321-featured-image-4.png"
-        },
-        {
-          "id": "eee5d43fead189e55bac9d295c979e1d24fbb7ff",
-          "author": "Prachi Kulkarni",
-          "description": "This post shows how to keep the AWS Agent Registry current automatically. Using AWS CloudTrail, Amazon EventBridge, AWS Lambda, and AgentCore Identity, an event-driven pipeline detects MCP server changes and pushes updated tool metadata to the registry with no stored secrets, across single- and multi-account environments.",
-          "link": "https://aws.amazon.com/blogs/machine-learning/automating-aws-agent-registry-updates-with-push-based-architecture/",
-          "publishedOn": "2026-11-11T20:52:48.000Z",
-          "wordCount": 45621,
-          "title": "Automating AWS Agent Registry updates with push-based architecture",
-          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/10/ML-21088-featured-image.png"
-        },
-        {
-          "id": "0e166aea5fc5e99de63f67eb0887a9fb579fb51f",
-          "author": "Asif Fouzi",
-          "description": "DXC Technology runs mission-critical managed IT services for regulated organizations across 70 countries. Learn how DXC built DCX OASIS, its Human+AI operating model, on a governed multi-model substrate in Amazon Bedrock, separating a resilient model substrate from a trusted harness that orchestrates, governs, and audits AI agents at scale.",
-          "link": "https://aws.amazon.com/blogs/machine-learning/how-dxc-technology-built-a-multi-model-ai-substrate-on-amazon-bedrock/",
-          "publishedOn": "2026-11-11T20:45:45.000Z",
-          "wordCount": 44698,
-          "title": "How DXC Technology built a multi-model AI substrate on Amazon Bedrock",
-          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/02/ML-21702-featured-image.png"
-        },
-        {
-          "id": "942893d15c6ed4a3b822a98a54e996da0a60453b",
-          "author": "Sabine Khan",
-          "description": "Every generative AI team keeps rebuilding the same components: RAG pipelines, document processors, and agent scaffolding. This post shows how to access a curated catalog of 23 production-ready, open source reusable assets from the AWS Generative AI Innovation Center, with real delivery results from DoorDash, Lyft, and Ricoh.",
-          "link": "https://aws.amazon.com/blogs/machine-learning/accelerating-generative-ai-delivery-with-reusable-assets/",
-          "publishedOn": "2026-11-11T19:19:21.000Z",
-          "wordCount": 44759,
-          "title": "Accelerating generative AI delivery with reusable assets",
-          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/02/ML-20608-featured-image.png"
-        },
-        {
-          "id": "ca32afd4562f4691a5e0c8183feb87808df97a2a",
-          "author": "Vishnu Elangovan",
-          "description": "Learn how to build an AI-driven product development lifecycle (AI-PDLC) with a suite of six AWS Quick agents that take you from scattered customer signals to a validated prototype across Discover, Decide, Design, and Prototype, with human approval at every gate and a specification ready to hand to coding agents like Kiro.",
-          "link": "https://aws.amazon.com/blogs/machine-learning/accelerating-product-development-with-ai-driven-lifecycle-management-ai-pdlc-in-aws-quick/",
-          "publishedOn": "2026-11-11T16:05:33.000Z",
-          "wordCount": 44818,
-          "title": "Accelerating product development with AI-driven lifecycle management (AI-PDLC) in AWS Quick",
-          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/11/Accelerating-product-development-with-AI-driven-lifecycle-management-AI-PDLC-in-AWS-Quick.png"
-        },
-        {
-          "id": "7134bb29ee133c2d22189c4c963a132a593c00aa",
-          "author": "Samaneh Aminikhanghahi",
-          "description": "The Universal Agent Evaluation Framework (UAEF) is a framework-agnostic system for evaluating AI agents. UAEF converts each framework's traces into one canonical format, scores them with 36 built-in metrics across 7 dimensions, and stores results so teams can compare agent versions and catch regressions.",
-          "link": "https://aws.amazon.com/blogs/machine-learning/uaef-a-framework-agnostic-system-for-closed-loop-evaluation-of-ai-agents/",
-          "publishedOn": "2026-11-11T15:50:55.000Z",
-          "wordCount": 45811,
-          "title": "UAEF: A framework-agnostic system for closed-loop evaluation of AI agents",
-          "enclosure": {
-            "length": "22714446",
-            "type": "video/mp4",
-            "url": "https://d2908q01vomqb2.cloudfront.net/artifacts/DBSBlogs/ML-21994/See_it_in_action.mp4"
-          },
-          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/04/ML-21994-featured-image.png"
-        },
-        {
-          "id": "09f20b599e1ea4e477b4979d15326bbd992cf96d",
-          "author": "Victor Wang",
-          "description": "AWS Marketplace now supports usage-based metering for Amazon SageMaker bidirectional streaming inference, so model providers can charge for what customers actually consume during a live stream. Deepgram is the launch partner, bringing usage-based speech-to-text and text-to-speech billing to AWS Marketplace.",
-          "link": "https://aws.amazon.com/blogs/machine-learning/introducing-usage-based-pricing-for-amazon-sagemaker-ai-bidirectional-streaming/",
-          "publishedOn": "2026-11-11T15:10:23.000Z",
-          "wordCount": 44608,
-          "title": "Introducing usage-based pricing for Amazon SageMaker AI bidirectional streaming",
-          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/10/28/ML-21045-featured-image.png"
         }
       ]
     }

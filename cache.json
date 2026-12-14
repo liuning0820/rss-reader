@@ -23,6 +23,16 @@
       "siteUrl": "https://sreweekly.com",
       "articles": [
         {
+          "id": "https://sreweekly.com/?p=1861",
+          "author": "lex",
+          "description": "View on sreweekly.com A message from our sponsor, incident.io: Breach or bad deploy? AI-generated code is blurring reliability and security. Join security and engineering leaders from incident.io on Dec 16th as they discuss this convergeance, along with how teams should run incidents before knowing what broke. Register Now → Incident Report: Ingestion Outage Wow, that […]",
+          "link": "https://sreweekly.com/sre-weekly-issue-547/",
+          "publishedOn": "2026-12-14T04:11:52.000Z",
+          "wordCount": 1205,
+          "title": "SRE Weekly Issue #547",
+          "imageUrl": null
+        },
+        {
           "id": "https://sreweekly.com/?p=1859",
           "author": "lex",
           "description": "View on sreweekly.com A message from our sponsor, JAMS Software: Atlassian ends Opsgenie support on April 5, 2027. Run JAMS Incident Management next to Opsgenie and confirm every page lands before you switch: voice, SMS, push, email, Slack, and Teams escalation until someone acknowledges every feature free for 14 days, no credit card ☞ Start […]",

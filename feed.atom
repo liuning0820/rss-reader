@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://liuning0820.github.io/rss-reader/index.html</id>
     <title>RSS Feed Reader</title>
-    <updated>2026-12-13T15:30:26.145Z</updated>
+    <updated>2026-12-14T06:02:59.156Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://liuning0820.github.io/rss-reader/index.html"/>
     <link rel="self" href="https://liuning0820.github.io/rss-reader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[SRE Weekly Issue #547]]></title>
+        <id>https://sreweekly.com/?p=1861</id>
+        <link href="https://sreweekly.com/sre-weekly-issue-547/"/>
+        <updated>2026-12-14T04:11:52.000Z</updated>
+        <summary type="html"><![CDATA[View on sreweekly.com A message from our sponsor, incident.io: Breach or bad deploy? AI-generated code is blurring reliability and security. Join security and engineering leaders from incident.io on Dec 16th as they discuss this convergeance, along with how teams should run incidents before knowing what broke. Register Now → Incident Report: Ingestion Outage Wow, that […]]]></summary>
+        <author>
+            <name>lex</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Introducing Claude Managed Agents for Amazon Bedrock (preview)]]></title>
         <id>4183c18dd958b3ac19109fa4bc1ac709ee30d22c</id>

@@ -97,6 +97,26 @@
       "siteUrl": "https://aws.amazon.com/blogs/machine-learning/",
       "articles": [
         {
+          "id": "9c4a79a822685b7ebd63d24ec24dc6c1cba5cd08",
+          "author": "Gayatri Ohri",
+          "description": "After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results. This post organizes the lessons into four dimensions you revisit for every new team or use case: Govern, Integrate, Enable, and Measure.",
+          "link": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
+          "publishedOn": "2026-12-14T20:02:11.000Z",
+          "wordCount": 49057,
+          "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22548-featured-image-1121x630.png"
+        },
+        {
+          "id": "a44f62234aa30aa921f6eb2958c782eaa8004254",
+          "author": "Phoebe Do",
+          "description": "At re:Invent 2026, agents were at the center of the conversation. Learn how new launches across Amazon Bedrock, Amazon Bedrock AgentCore and Strands Agents help you control AI costs, govern agent fleets, let agents act in your business systems, and choose where to build and run agents.",
+          "link": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+          "publishedOn": "2026-12-14T18:44:07.000Z",
+          "wordCount": 48452,
+          "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-22511-featured-image-1121x630.png"
+        },
+        {
           "id": "4183c18dd958b3ac19109fa4bc1ac709ee30d22c",
           "author": "Dani Mitchell",
           "description": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.",

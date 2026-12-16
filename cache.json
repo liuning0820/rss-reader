@@ -61,16 +61,6 @@
           "wordCount": 1064,
           "title": "SRE Weekly Issue #544",
           "imageUrl": null
-        },
-        {
-          "id": "https://sreweekly.com/?p=1844",
-          "author": "lex",
-          "description": "View on sreweekly.com A message from our sponsor, Incident.io: Your agent is only as useful as the tools it can reach, and only as safe as the limits you set. Join incident.io’s engineering team for an Extensions showcase. We’ll build a skill live, watch it run, and safely deploy. Register Now → Introducing 100 Things […]",
-          "link": "https://sreweekly.com/sre-weekly-issue-543/",
-          "publishedOn": "2026-11-16T02:53:30.000Z",
-          "wordCount": 1161,
-          "title": "SRE Weekly Issue #543",
-          "imageUrl": null
         }
       ]
     },
@@ -96,6 +86,66 @@
       "feedUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
       "siteUrl": "https://aws.amazon.com/blogs/machine-learning/",
       "articles": [
+        {
+          "id": "68b2252c154cbf6ae26f78308df66ba4469216b7",
+          "author": "Mariah Miller",
+          "description": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players.",
+          "link": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+          "publishedOn": "2026-12-15T20:43:18.000Z",
+          "wordCount": 48584,
+          "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/11/ML-22525-featured-image-1121x630.png"
+        },
+        {
+          "id": "0f0d09214a8252119b79be27231777f552c92b70",
+          "author": "Min Bai",
+          "description": "Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.",
+          "link": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
+          "publishedOn": "2026-12-15T19:38:01.000Z",
+          "wordCount": 47885,
+          "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/15/ML-22466-featured-image-1-1121x630.png"
+        },
+        {
+          "id": "e548e3306fbcf8c100705e869c6b51e234f4efbd",
+          "author": "Suheel Farooq",
+          "description": "Amazon SageMaker AI online model monitoring scores your model's live answers against a quality bar every few minutes, with no ground-truth labels. We set it up end to end through SageMaker AI optimizer to catch a retrieval regression, shadow-test a cheaper model, and fine-tune it to match production quality.",
+          "link": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
+          "publishedOn": "2026-12-15T19:22:56.000Z",
+          "wordCount": 50706,
+          "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
+          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-22421-featured-image-1121x630.png"
+        },
+        {
+          "id": "34104385af1790c267bfef0e8ba36acc2725abf0",
+          "author": "Pallavi shirude",
+          "description": "Most teams start with a Q&A box wired to a knowledge base, until users stop asking and start demanding action. This post is an honest look at moving from knowledge-base Q&A to AWS Quick chat agents: what changes, what carries over, where the engineering effort goes, and how the economics shift.",
+          "link": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
+          "publishedOn": "2026-12-15T16:39:10.000Z",
+          "wordCount": 48426,
+          "title": "When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick",
+          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-21483-featured-image-1-1121x630.png"
+        },
+        {
+          "id": "5c252f5b614833f1c4ac606264aa0df3c73d15d1",
+          "author": "Yoonseo Kim",
+          "description": "Moving an AI agent from prototype to production raises hard questions: where to run the code it generates, how to keep session state across components, and how to keep sensitive data off the internet. This post shares how Deep Insight answers them with code execution on AWS Fargate, Amazon S3 as a shared data hub, and a layered VPC security design.",
+          "link": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/",
+          "publishedOn": "2026-12-15T16:34:45.000Z",
+          "wordCount": 49506,
+          "title": "Harness engineering in practice: moving Deep Insight from development to production",
+          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-21083-featured-image-1-1121x630.png"
+        },
+        {
+          "id": "56f82c68932f67dc6136050a36b3e9aab3a73a6b",
+          "author": "Wenjin Li",
+          "description": "Amazon Finance Technology built a human-in-the-loop, multi-agent workflow on Amazon Bedrock AgentCore to manage the lifecycle of Amazon's corporate bank accounts. This post covers the architecture, the event-driven reconciliation loop that coordinates five specialized agents, and the design decisions that keep Treasury in control of every irreversible action.",
+          "link": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
+          "publishedOn": "2026-12-15T16:32:34.000Z",
+          "wordCount": 49474,
+          "title": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
+          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-22480-featured-image-1121x630.png"
+        },
         {
           "id": "9c4a79a822685b7ebd63d24ec24dc6c1cba5cd08",
           "author": "Gayatri Ohri",

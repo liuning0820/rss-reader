@@ -2,10 +2,40 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://liuning0820.github.io/rss-reader/index.html</id>
     <title>RSS Feed Reader</title>
-    <updated>2026-12-16T13:09:58.033Z</updated>
+    <updated>2026-12-16T22:01:00.887Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://liuning0820.github.io/rss-reader/index.html"/>
     <link rel="self" href="https://liuning0820.github.io/rss-reader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Build agentic customer research workflows with AWS Quick and Listen Labs]]></title>
+        <id>1465898c2016d5fcc36e2ac8db51017c17ed534d</id>
+        <link href="https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/"/>
+        <updated>2026-12-16T20:36:31.000Z</updated>
+        <summary type="html"><![CDATA[Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a reusable Skill.]]></summary>
+        <author>
+            <name>Allie Rawson</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How Sevii builds autonomous cyber defense agents with Amazon Bedrock]]></title>
+        <id>3d061d04ad881d6494d9cc82c0e67b70965ca770</id>
+        <link href="https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/"/>
+        <updated>2026-12-16T19:53:32.000Z</updated>
+        <summary type="html"><![CDATA[Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the security controls to consider when evaluating autonomous remediation.]]></summary>
+        <author>
+            <name>Stephen Collins</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Trust in Depth at work: Let agents do more, on your terms]]></title>
+        <id>23d299a4d278026248fe73102acbcebf28f05fc7</id>
+        <link href="https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/"/>
+        <updated>2026-12-16T16:43:51.000Z</updated>
+        <summary type="html"><![CDATA[AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth, this post shows how AWS Greenlight, AWS IAM for agents, and enforcement outside the agent let you delegate work that's hard to undo.]]></summary>
+        <author>
+            <name>Shawn Bice</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock]]></title>
         <id>68b2252c154cbf6ae26f78308df66ba4469216b7</id>

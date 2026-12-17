@@ -2,10 +2,60 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://liuning0820.github.io/rss-reader/index.html</id>
     <title>RSS Feed Reader</title>
-    <updated>2026-12-17T12:21:33.732Z</updated>
+    <updated>2026-12-17T18:49:16.210Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://liuning0820.github.io/rss-reader/index.html"/>
     <link rel="self" href="https://liuning0820.github.io/rss-reader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2]]></title>
+        <id>b8a5b6c4bac0e9cc78120cb6baa1567bceab2a00</id>
+        <link href="https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/"/>
+        <updated>2026-12-17T18:31:34.000Z</updated>
+        <summary type="html"><![CDATA[GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours.]]></summary>
+        <author>
+            <name>Sangmin Song</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How operations teams use AWS Quick to achieve operational excellence]]></title>
+        <id>bef1777e0d406965051b9bf738e8969bfbe200bf</id>
+        <link href="https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/"/>
+        <updated>2026-12-17T18:12:48.000Z</updated>
+        <summary type="html"><![CDATA[Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer. Learn how AWS Quick helps operations teams achieve operational excellence by automating cross-system workflows, delivering scheduled reports, and answering questions from your team's collective knowledge in natural language.]]></summary>
+        <author>
+            <name>Michael Griffiths</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Where to split large models across GPU nodes, Part 1: Training]]></title>
+        <id>29c92b38b2168b407321dcb5fb6011c4b698e76f</id>
+        <link href="https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/"/>
+        <updated>2026-12-17T16:07:20.000Z</updated>
+        <summary type="html"><![CDATA[When a multi-node training job splits a model across GPUs the wrong way, it can lose nearly half its throughput to the network. In this first of two posts, you build a placement-aware workflow for multi-node training on Amazon EKS and SageMaker HyperPod: verify your EFA transport, read the network topology, choose the layout, order ranks, and schedule for placement.]]></summary>
+        <author>
+            <name>Andrew Smith</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Where to split large models across GPU nodes, Part 2: Inference]]></title>
+        <id>a9ace17ecfe6d399fd9f9dc3b1a1f28c5e2d2be9</id>
+        <link href="https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/"/>
+        <updated>2026-12-17T16:07:06.000Z</updated>
+        <summary type="html"><![CDATA[Serving a large model across GPU nodes exposes the network on every token. This second of two posts turns the part 1 workflow to inference on Amazon EKS and SageMaker HyperPod: replicate a model that fits, put pipeline parallelism across nodes when it doesn't, go wide on experts with DeepEP on EFA, disaggregate prefill and decode, and keep each replica close.]]></summary>
+        <author>
+            <name>Andrew Smith</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[From baseline to best model: Customizing and hosting models with SageMaker AI optimizer]]></title>
+        <id>05d98c7b27baed08c44d5308346fd0c71e1c7371</id>
+        <link href="https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/"/>
+        <updated>2026-12-17T16:02:12.000Z</updated>
+        <summary type="html"><![CDATA[Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI. You describe your task and quality bar, and an AI agent proposes a plan, tests off-the-shelf models, and runs experiments from prompt optimization to fine-tuning. This post walks through its fine-tuning, leaderboard, and model hosting features on an intent classification use case.]]></summary>
+        <author>
+            <name>Durga Sury</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Build agentic customer research workflows with AWS Quick and Listen Labs]]></title>
         <id>1465898c2016d5fcc36e2ac8db51017c17ed534d</id>

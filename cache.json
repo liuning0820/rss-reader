@@ -3,8 +3,18 @@
     {
       "title": "Chris Swan's Weblog",
       "feedUrl": "https://blog.thestateofme.com/feed/",
-      "siteUrl": "https://blog.thestateofme.com",
+      "siteUrl": "http://blog.thestateofme.com",
       "articles": [
+        {
+          "id": "https://blog.thestateofme.com/?p=7128",
+          "author": "Chris Swan",
+          "description": "Pupdate It’s been pretty dry, but the back end of the month has been cold, so the boys have been wearing their (new) coats a lot. Cross trainer bother A few weeks back I’d noticed my Horizon Andes 7i making funny noises, which I tracked down to a broken rubber strip that was relatively easily […]",
+          "link": "http://blog.thestateofme.com/2026/12/05/november-2026/",
+          "publishedOn": "2026-12-05T14:09:36.000Z",
+          "wordCount": 3870,
+          "title": "November 2026",
+          "imageUrl": "https://blog.thestateofme.com/wp-content/uploads/2026/11/pups_202611.jpg"
+        },
         {
           "id": "http://blog.thestateofme.com/?p=7128",
           "author": "Chris Swan",
@@ -1085,16 +1095,6 @@
           "wordCount": 45127,
           "title": "Responsible AI for agentic AI: A phased roadmap for platform and application teams",
           "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/10/29/ML-21131-featured-image.png"
-        },
-        {
-          "id": "0a44cff15a84618242302af42dadcc4ef349495d",
-          "author": "Shubham Gupta",
-          "description": "ArisGlobal runs NavaX, its life-sciences AI engine, on Amazon Bedrock. By caching the shared prompt prefix instead of each per-case document, ArisGlobal cut effective input cost by about 50% and overall monthly inference spend by about 40%, while onboarding more tenants without proportional cost growth.",
-          "link": "https://aws.amazon.com/blogs/machine-learning/how-arisglobal-scaled-generative-ai-inference-on-amazon-bedrock/",
-          "publishedOn": "2026-11-17T15:57:09.000Z",
-          "wordCount": 44438,
-          "title": "How ArisGlobal scaled generative AI inference on Amazon Bedrock",
-          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/16/ML-21195-featured-image.png"
         }
       ]
     }

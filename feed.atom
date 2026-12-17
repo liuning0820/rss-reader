@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://liuning0820.github.io/rss-reader/index.html</id>
     <title>RSS Feed Reader</title>
-    <updated>2026-12-16T22:01:00.887Z</updated>
+    <updated>2026-12-17T04:39:14.030Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://liuning0820.github.io/rss-reader/index.html"/>
     <link rel="self" href="https://liuning0820.github.io/rss-reader/feed.atom"/>
@@ -484,6 +484,16 @@
         <summary type="html"><![CDATA[View on sreweekly.com A message from our sponsor, JAMS Software: Atlassian ends Opsgenie support on April 5, 2027. Run JAMS Incident Management next to Opsgenie and confirm every page lands before you switch: voice, SMS, push, email, Slack, and Teams escalation until someone acknowledges every feature free for 14 days, no credit card ☞ Start […]]]></summary>
         <author>
             <name>lex</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[November 2026]]></title>
+        <id>https://blog.thestateofme.com/?p=7128</id>
+        <link href="http://blog.thestateofme.com/2026/12/05/november-2026/"/>
+        <updated>2026-12-05T14:09:36.000Z</updated>
+        <summary type="html"><![CDATA[Pupdate It’s been pretty dry, but the back end of the month has been cold, so the boys have been wearing their (new) coats a lot. Cross trainer bother A few weeks back I’d noticed my Horizon Andes 7i making funny noises, which I tracked down to a broken rubber strip that was relatively easily […]]]></summary>
+        <author>
+            <name>Chris Swan</name>
         </author>
     </entry>
     <entry>
@@ -1034,16 +1044,6 @@
         <summary type="html"><![CDATA[Enterprises adopting agentic AI at scale need platforms that embed responsible AI from the start. This post gives platform and application teams a three-phase roadmap (governance foundation, pilot deployment, and evaluation and hardening) that maps the AWS Responsible AI Lens pillars to each phase, with guidance on when to revisit each one.]]></summary>
         <author>
             <name>Mia Chang</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How ArisGlobal scaled generative AI inference on Amazon Bedrock]]></title>
-        <id>0a44cff15a84618242302af42dadcc4ef349495d</id>
-        <link href="https://aws.amazon.com/blogs/machine-learning/how-arisglobal-scaled-generative-ai-inference-on-amazon-bedrock/"/>
-        <updated>2026-11-17T15:57:09.000Z</updated>
-        <summary type="html"><![CDATA[ArisGlobal runs NavaX, its life-sciences AI engine, on Amazon Bedrock. By caching the shared prompt prefix instead of each per-case document, ArisGlobal cut effective input cost by about 50% and overall monthly inference spend by about 40%, while onboarding more tenants without proportional cost growth.]]></summary>
-        <author>
-            <name>Shubham Gupta</name>
         </author>
     </entry>
 </feed>

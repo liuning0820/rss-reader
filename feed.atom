@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://liuning0820.github.io/rss-reader/index.html</id>
     <title>RSS Feed Reader</title>
-    <updated>2026-12-17T18:49:16.210Z</updated>
+    <updated>2026-12-17T23:20:02.402Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://liuning0820.github.io/rss-reader/index.html"/>
     <link rel="self" href="https://liuning0820.github.io/rss-reader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Build and refine dashboards through conversation in AWS Quick]]></title>
+        <id>3c93f9470cf4fc8ce9fb7f663fa0007869695b0a</id>
+        <link href="https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/"/>
+        <updated>2026-12-17T21:02:54.000Z</updated>
+        <summary type="html"><![CDATA[AWS Quick now lets authors build and refine a complete multi-sheet analysis through conversation, then publish it as a dashboard. This post follows one category review from the first prompt to a finished analysis in AWS Quick chat and the docked analysis editor, and the checks that stay with you as the author.]]></summary>
+        <author>
+            <name>Alberto Alonso</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2]]></title>
         <id>b8a5b6c4bac0e9cc78120cb6baa1567bceab2a00</id>

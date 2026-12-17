@@ -3,7 +3,7 @@
     {
       "title": "Chris Swan's Weblog",
       "feedUrl": "https://blog.thestateofme.com/feed/",
-      "siteUrl": "http://blog.thestateofme.com",
+      "siteUrl": "https://blog.thestateofme.com",
       "articles": [
         {
           "id": "https://blog.thestateofme.com/?p=7128",
@@ -96,6 +96,16 @@
       "feedUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
       "siteUrl": "https://aws.amazon.com/blogs/machine-learning/",
       "articles": [
+        {
+          "id": "3c93f9470cf4fc8ce9fb7f663fa0007869695b0a",
+          "author": "Alberto Alonso",
+          "description": "AWS Quick now lets authors build and refine a complete multi-sheet analysis through conversation, then publish it as a dashboard. This post follows one category review from the first prompt to a finished analysis in AWS Quick chat and the docked analysis editor, and the checks that stay with you as the author.",
+          "link": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
+          "publishedOn": "2026-12-17T21:02:54.000Z",
+          "wordCount": 49078,
+          "title": "Build and refine dashboards through conversation in AWS Quick",
+          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/15/ML-22443-featured-image-1121x630.png"
+        },
         {
           "id": "b8a5b6c4bac0e9cc78120cb6baa1567bceab2a00",
           "author": "Sangmin Song",

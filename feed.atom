@@ -2,10 +2,40 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://liuning0820.github.io/rss-reader/index.html</id>
     <title>RSS Feed Reader</title>
-    <updated>2026-12-18T17:22:14.229Z</updated>
+    <updated>2026-12-18T21:34:40.311Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://liuning0820.github.io/rss-reader/index.html"/>
     <link rel="self" href="https://liuning0820.github.io/rss-reader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Introducing GLM 5.4 on Amazon Bedrock]]></title>
+        <id>63888c8a5f1e6315bb63b13283b84e96881fbdb1</id>
+        <link href="https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/"/>
+        <updated>2026-12-18T19:10:24.000Z</updated>
+        <summary type="html"><![CDATA[GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.]]></summary>
+        <author>
+            <name>Alex Thewsey</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Set numeric targets in Amazon SageMaker AI inference recommendations]]></title>
+        <id>71100dd8dd1c7fdaee58365af8d639a7aaac5a69</id>
+        <link href="https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/"/>
+        <updated>2026-12-18T18:44:55.000Z</updated>
+        <summary type="html"><![CDATA[Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready recommendations marked MET or NOT_MET against it.]]></summary>
+        <author>
+            <name>Mona Mona</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore]]></title>
+        <id>22181af5e9ee85ffd81190828796b88bce44778b</id>
+        <link href="https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/"/>
+        <updated>2026-12-18T18:17:12.000Z</updated>
+        <summary type="html"><![CDATA[AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated costs to agents, sessions, traces, and spans, set Amazon CloudWatch cost alarms, and score cost efficiency against task success.]]></summary>
+        <author>
+            <name>Eric Peña</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Build and refine dashboards through conversation in AWS Quick]]></title>
         <id>3c93f9470cf4fc8ce9fb7f663fa0007869695b0a</id>

@@ -3,7 +3,7 @@
     {
       "title": "Chris Swan's Weblog",
       "feedUrl": "https://blog.thestateofme.com/feed/",
-      "siteUrl": "http://blog.thestateofme.com",
+      "siteUrl": "https://blog.thestateofme.com",
       "articles": [
         {
           "id": "https://blog.thestateofme.com/?p=7128",
@@ -905,46 +905,6 @@
           "wordCount": 47960,
           "title": "Using NVIDIA Run:ai GPU Fractioning on Amazon EKS",
           "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/19/ML-22238-featured-image.png"
-        },
-        {
-          "id": "bc37888f62d641a4c4d60233598cdb1fdb44d420",
-          "author": "Sandeep Raveesh-Babu",
-          "description": "Amazon SageMaker AI Serverless Model Customization now supports Full Fine-Tuning (FFT). This post explores when FFT outperforms LoRA across key benchmarks, examines the spectral properties of model weight matrices behind the quality gap, shares practical hyperparameter tuning guidelines, and shows how to get started.",
-          "link": "https://aws.amazon.com/blogs/machine-learning/full-fine-tuning-fft-on-sagemaker-ai-serverless-model-customization/",
-          "publishedOn": "2026-11-19T00:15:58.000Z",
-          "wordCount": 46920,
-          "title": "Full Fine-Tuning (FFT) on SageMaker AI Serverless Model Customization",
-          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/16/ML-21644-featured-image.png"
-        },
-        {
-          "id": "7561fc3d330a372ef121d07f7930d0f64fd7d3eb",
-          "author": "Summer Devlin",
-          "description": "Exa's neural search engine is backed by an in-house vector database, so the unit economics of embedding tens of billions of web documents drive the business. This post shares how Exa optimized embedding inference on AWS Neuron hardware (Inferentia2 and Trainium2) with custom NKI kernels, reaching a 47% gain in performance and cost per million documents.",
-          "link": "https://aws.amazon.com/blogs/machine-learning/exa-boosts-embedding-throughput-by-50-to-index-billions-of-documents-on-aws-ai-chips/",
-          "publishedOn": "2026-11-18T23:58:22.000Z",
-          "wordCount": 46303,
-          "title": "Exa boosts embedding throughput by 50% to index billions of documents on AWS AI chips",
-          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/13/ML-22138-featured-image-1.png"
-        },
-        {
-          "id": "f425cf3fa0c23388415ee5b2e7e465135fd29761",
-          "author": "Roy Allela",
-          "description": "Large training jobs can stall or compute wrong results even when every node looks healthy. Amazon SageMaker HyperPod now adds workload recovery and expanded infrastructure checks that catch these failures sooner and raise the goodput of your training workloads.",
-          "link": "https://aws.amazon.com/blogs/machine-learning/introducing-workload-recovery-and-expanded-infrastructure-checks-on-amazon-sagemaker-hyperpod/",
-          "publishedOn": "2026-11-18T23:03:29.000Z",
-          "wordCount": 50636,
-          "title": "Introducing workload recovery and expanded infrastructure checks on Amazon SageMaker HyperPod",
-          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/17/ML-22383-featured-image.png"
-        },
-        {
-          "id": "179a030b28535518f068b87e596fbaedc2dd8926",
-          "author": "Dan Ferguson",
-          "description": "The Amazon SageMaker JumpStart Model Leaderboard compares 70+ foundation models side by side on quality, speed, and cost, directly in SageMaker Studio. Learn what the leaderboard shows, how AWS benchmarks models, and how to go from a shortlist to a deployed model.",
-          "link": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-sagemaker-jumpstart-model-leaderboard/",
-          "publishedOn": "2026-11-18T22:31:04.000Z",
-          "wordCount": 47006,
-          "title": "Introducing the Amazon SageMaker JumpStart Model Leaderboard",
-          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/18/ML-22496-featured-image.png"
         }
       ]
     }

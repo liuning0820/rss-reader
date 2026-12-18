@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://liuning0820.github.io/rss-reader/index.html</id>
     <title>RSS Feed Reader</title>
-    <updated>2026-12-18T10:19:01.923Z</updated>
+    <updated>2026-12-18T17:22:14.229Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://liuning0820.github.io/rss-reader/index.html"/>
     <link rel="self" href="https://liuning0820.github.io/rss-reader/feed.atom"/>
@@ -854,46 +854,6 @@
         <summary type="html"><![CDATA[Learn how to run two memory-bounded Kubernetes Pods on a single NVIDIA A10G GPU using open-source NVIDIA Run:ai GPU Fractioning on Amazon EKS. This walkthrough builds a custom Amazon Linux 2023 image, installs KAI Scheduler and the GPU Fractioning Operator, and validates per-Pod GPU-memory contracts with enforcement and metrics.]]></summary>
         <author>
             <name>Muru Bhaskaran</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Full Fine-Tuning (FFT) on SageMaker AI Serverless Model Customization]]></title>
-        <id>bc37888f62d641a4c4d60233598cdb1fdb44d420</id>
-        <link href="https://aws.amazon.com/blogs/machine-learning/full-fine-tuning-fft-on-sagemaker-ai-serverless-model-customization/"/>
-        <updated>2026-11-19T00:15:58.000Z</updated>
-        <summary type="html"><![CDATA[Amazon SageMaker AI Serverless Model Customization now supports Full Fine-Tuning (FFT). This post explores when FFT outperforms LoRA across key benchmarks, examines the spectral properties of model weight matrices behind the quality gap, shares practical hyperparameter tuning guidelines, and shows how to get started.]]></summary>
-        <author>
-            <name>Sandeep Raveesh-Babu</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Exa boosts embedding throughput by 50% to index billions of documents on AWS AI chips]]></title>
-        <id>7561fc3d330a372ef121d07f7930d0f64fd7d3eb</id>
-        <link href="https://aws.amazon.com/blogs/machine-learning/exa-boosts-embedding-throughput-by-50-to-index-billions-of-documents-on-aws-ai-chips/"/>
-        <updated>2026-11-18T23:58:22.000Z</updated>
-        <summary type="html"><![CDATA[Exa's neural search engine is backed by an in-house vector database, so the unit economics of embedding tens of billions of web documents drive the business. This post shares how Exa optimized embedding inference on AWS Neuron hardware (Inferentia2 and Trainium2) with custom NKI kernels, reaching a 47% gain in performance and cost per million documents.]]></summary>
-        <author>
-            <name>Summer Devlin</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Introducing workload recovery and expanded infrastructure checks on Amazon SageMaker HyperPod]]></title>
-        <id>f425cf3fa0c23388415ee5b2e7e465135fd29761</id>
-        <link href="https://aws.amazon.com/blogs/machine-learning/introducing-workload-recovery-and-expanded-infrastructure-checks-on-amazon-sagemaker-hyperpod/"/>
-        <updated>2026-11-18T23:03:29.000Z</updated>
-        <summary type="html"><![CDATA[Large training jobs can stall or compute wrong results even when every node looks healthy. Amazon SageMaker HyperPod now adds workload recovery and expanded infrastructure checks that catch these failures sooner and raise the goodput of your training workloads.]]></summary>
-        <author>
-            <name>Roy Allela</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Introducing the Amazon SageMaker JumpStart Model Leaderboard]]></title>
-        <id>179a030b28535518f068b87e596fbaedc2dd8926</id>
-        <link href="https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-sagemaker-jumpstart-model-leaderboard/"/>
-        <updated>2026-11-18T22:31:04.000Z</updated>
-        <summary type="html"><![CDATA[The Amazon SageMaker JumpStart Model Leaderboard compares 70+ foundation models side by side on quality, speed, and cost, directly in SageMaker Studio. Learn what the leaderboard shows, how AWS benchmarks models, and how to go from a shortlist to a deployed model.]]></summary>
-        <author>
-            <name>Dan Ferguson</name>
         </author>
     </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://liuning0820.github.io/rss-reader/index.html</id>
     <title>RSS Feed Reader</title>
-    <updated>2026-12-20T03:39:11.798Z</updated>
+    <updated>2026-12-20T09:54:35.325Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://liuning0820.github.io/rss-reader/index.html"/>
     <link rel="self" href="https://liuning0820.github.io/rss-reader/feed.atom"/>
@@ -704,26 +704,6 @@
         <summary type="html"><![CDATA[Amazon SageMaker HyperPod introduces the Global Inference Gateway, one managed endpoint that routes inference requests across your HyperPod clusters in one Region or across Regions. It picks the best cluster, fails over automatically, and authenticates every request with SigV4 and IAM over AWS PrivateLink.]]></summary>
         <author>
             <name>Dmitry Soldatkin</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Standard Bank Group automates AI risk assessment for generative AI]]></title>
-        <id>c9f8f02479f8aa3b6d8d4df189a3bdad61de5a89</id>
-        <link href="https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai/"/>
-        <updated>2026-11-20T20:37:31.000Z</updated>
-        <summary type="html"><![CDATA[Standard Bank Group automated the evidence behind its generative AI approval gates. Working with AWS Professional Services, the bank built an assessment in its own AWS account that scores each use case against international AI standards and its own policies using LLM-as-a-judge on Amazon Bedrock, giving risk committees consistent, traceable evidence.]]></summary>
-        <author>
-            <name>Tala Qraitem</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Announcing Amazon Textract Insights: Verifiable generative AI for documents]]></title>
-        <id>9fcc26a95aa36a1d89af71508fa651ff1a91c61f</id>
-        <link href="https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents/"/>
-        <updated>2026-11-20T20:22:00.000Z</updated>
-        <summary type="html"><![CDATA[Announcing the general availability of Amazon Textract Insights, a new generative AI feature of Amazon Textract. Describe the fields you need in natural language, submit a document or a mixed packet, and receive structured results with a confidence score and page-level grounding for each value, with no model training required.]]></summary>
-        <author>
-            <name>Keith Mascarenhas</name>
         </author>
     </entry>
 </feed>

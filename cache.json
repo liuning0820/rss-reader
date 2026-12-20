@@ -740,26 +740,6 @@
           "wordCount": 47277,
           "title": "Introducing Amazon SageMaker HyperPod Global Inference Gateway: One endpoint across Regions and clusters",
           "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/20/ML-22376-featured-image-1.png"
-        },
-        {
-          "id": "c9f8f02479f8aa3b6d8d4df189a3bdad61de5a89",
-          "author": "Tala Qraitem",
-          "description": "Standard Bank Group automated the evidence behind its generative AI approval gates. Working with AWS Professional Services, the bank built an assessment in its own AWS account that scores each use case against international AI standards and its own policies using LLM-as-a-judge on Amazon Bedrock, giving risk committees consistent, traceable evidence.",
-          "link": "https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai/",
-          "publishedOn": "2026-11-20T20:37:31.000Z",
-          "wordCount": 47167,
-          "title": "How Standard Bank Group automates AI risk assessment for generative AI",
-          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/19/ML-22493-featured-image.png"
-        },
-        {
-          "id": "9fcc26a95aa36a1d89af71508fa651ff1a91c61f",
-          "author": "Keith Mascarenhas",
-          "description": "Announcing the general availability of Amazon Textract Insights, a new generative AI feature of Amazon Textract. Describe the fields you need in natural language, submit a document or a mixed packet, and receive structured results with a confidence score and page-level grounding for each value, with no model training required.",
-          "link": "https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents/",
-          "publishedOn": "2026-11-20T20:22:00.000Z",
-          "wordCount": 46479,
-          "title": "Announcing Amazon Textract Insights: Verifiable generative AI for documents",
-          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/18/ML-22308-featured-image.png"
         }
       ]
     }

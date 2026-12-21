@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://liuning0820.github.io/rss-reader/index.html</id>
     <title>RSS Feed Reader</title>
-    <updated>2026-12-21T03:56:36.342Z</updated>
+    <updated>2026-12-21T11:33:49.369Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://liuning0820.github.io/rss-reader/index.html"/>
     <link rel="self" href="https://liuning0820.github.io/rss-reader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[SRE Weekly Issue #548]]></title>
+        <id>https://sreweekly.com/?p=1866</id>
+        <link href="https://sreweekly.com/sre-weekly-issue-548/"/>
+        <updated>2026-12-21T04:31:37.000Z</updated>
+        <summary type="html"><![CDATA[View on sreweekly.com A message from our sponsor, Honeycomb: More telemetry doesn’t automatically mean better reliability. Learn how to build observability practices that help SREs find meaningful signals, improve instrumentation, and make smarter SLO decisions with Honeycomb’s Observability Masterclass a six part, on-demand series taught by Liz Fong-Jones. How to keep GCP load balancers from […]]]></summary>
+        <author>
+            <name>lex</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Introducing GLM 5.4 on Amazon Bedrock]]></title>
         <id>63888c8a5f1e6315bb63b13283b84e96881fbdb1</id>

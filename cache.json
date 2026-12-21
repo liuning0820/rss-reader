@@ -3,7 +3,7 @@
     {
       "title": "Chris Swan's Weblog",
       "feedUrl": "https://blog.thestateofme.com/feed/",
-      "siteUrl": "http://blog.thestateofme.com",
+      "siteUrl": "https://blog.thestateofme.com",
       "articles": [
         {
           "id": "https://blog.thestateofme.com/?p=7128",
@@ -32,6 +32,16 @@
       "feedUrl": "http://sreweekly.com/feed/",
       "siteUrl": "https://sreweekly.com",
       "articles": [
+        {
+          "id": "https://sreweekly.com/?p=1866",
+          "author": "lex",
+          "description": "View on sreweekly.com A message from our sponsor, Honeycomb: More telemetry doesn’t automatically mean better reliability. Learn how to build observability practices that help SREs find meaningful signals, improve instrumentation, and make smarter SLO decisions with Honeycomb’s Observability Masterclass a six part, on-demand series taught by Liz Fong-Jones. How to keep GCP load balancers from […]",
+          "link": "https://sreweekly.com/sre-weekly-issue-548/",
+          "publishedOn": "2026-12-21T04:31:37.000Z",
+          "wordCount": 1105,
+          "title": "SRE Weekly Issue #548",
+          "imageUrl": null
+        },
         {
           "id": "https://sreweekly.com/?p=1861",
           "author": "lex",

@@ -71,16 +71,6 @@
           "wordCount": 1076,
           "title": "SRE Weekly Issue #545",
           "imageUrl": null
-        },
-        {
-          "id": "https://sreweekly.com/?p=1846",
-          "author": "lex",
-          "description": "View on sreweekly.com A message from our sponsor, JAMS Software: Our support team moved its on-call off PagerDuty in under an hour. JAMS Incident Management checks your PagerDuty account read-only, then imports: schedules, rotations, and overrides escalation policies, teams, and people without emailing, texting, or calling anyone ☞ Run the PagerDuty conversion, free for 14 […]",
-          "link": "https://sreweekly.com/sre-weekly-issue-544/",
-          "publishedOn": "2026-11-23T04:06:38.000Z",
-          "wordCount": 1064,
-          "title": "SRE Weekly Issue #544",
-          "imageUrl": null
         }
       ]
     },
@@ -95,6 +85,16 @@
       "feedUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
       "siteUrl": "https://aws.amazon.com/blogs/machine-learning/",
       "articles": [
+        {
+          "id": "0cbe085791fbf9eef9736b28baccb2c138a030f4",
+          "author": "Darren Wang",
+          "description": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to a deployment path, generates handlers, packages with AWS CDK, and validates every migration against your original scores.",
+          "link": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+          "publishedOn": "2026-12-22T16:48:34.000Z",
+          "wordCount": 49211,
+          "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22039-featured-image-1121x630.png"
+        },
         {
           "id": "285ae8da1d106ad3a84e54000207187817bdb4e4",
           "author": "Aman Arora",

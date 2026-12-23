@@ -3,7 +3,7 @@
     {
       "title": "Chris Swan's Weblog",
       "feedUrl": "https://blog.thestateofme.com/feed/",
-      "siteUrl": "http://blog.thestateofme.com",
+      "siteUrl": "https://blog.thestateofme.com",
       "articles": [
         {
           "id": "https://blog.thestateofme.com/?p=7128",
@@ -85,6 +85,66 @@
       "feedUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
       "siteUrl": "https://aws.amazon.com/blogs/machine-learning/",
       "articles": [
+        {
+          "id": "c555e402a3d99a45a136bd93eb21cb03724109c9",
+          "author": "Youzhi Luo",
+          "description": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required.",
+          "link": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+          "publishedOn": "2026-12-22T23:26:22.000Z",
+          "wordCount": 48103,
+          "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22462-featured-image-1121x630.png"
+        },
+        {
+          "id": "daa8192ae654f241568accfccf9384e738626334",
+          "author": "Leen Alattas",
+          "description": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it delivered for customers.",
+          "link": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+          "publishedOn": "2026-12-22T23:03:22.000Z",
+          "wordCount": 46955,
+          "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22243-featured-image-1121x630.png"
+        },
+        {
+          "id": "0fdb8132872036cdb35b241e4701db22affd4135",
+          "author": "Gautam Kottur",
+          "description": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full observability.",
+          "link": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+          "publishedOn": "2026-12-22T22:45:37.000Z",
+          "wordCount": 52039,
+          "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-21389-featured-image-1121x630.png"
+        },
+        {
+          "id": "1a39be9fc9fe87695e8b45abd2d8c4797a31501e",
+          "author": "Rui Dong",
+          "description": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's policy document, which authoring decisions it makes, and how the wording of a rule shapes the policy you get.",
+          "link": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+          "publishedOn": "2026-12-22T21:40:14.000Z",
+          "wordCount": 48748,
+          "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22483-featured-image-1121x630.png"
+        },
+        {
+          "id": "e4018eeac353e82a4fc4e83ebef2ac1c030d3520",
+          "author": "Bingchen Liu",
+          "description": "Code LLMs do well on languages common in public data and poorly on those that aren't. This post covers a joint AWS and SAP engagement that post-trained Amazon Nova 2 Lite for ABAP and the SAP Ariba codebase using a two-stage continued pre-training and supervised fine-tuning recipe, with execution-based evaluation on a live SAP system.",
+          "link": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+          "publishedOn": "2026-12-22T19:42:53.000Z",
+          "wordCount": 49018,
+          "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-22304-featured-image-1121x630.png"
+        },
+        {
+          "id": "6e8b3b59873c4d5a895d8626c98bcd10d7c7daf1",
+          "author": "Emily Brodman",
+          "description": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two agentic workflows, a cross-border tax memo and a clause review across agreements, then save the process as a reusable Skill.",
+          "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+          "publishedOn": "2026-12-22T19:38:45.000Z",
+          "wordCount": 49825,
+          "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22386-featured-image-1121x630.png"
+        },
         {
           "id": "0cbe085791fbf9eef9736b28baccb2c138a030f4",
           "author": "Darren Wang",

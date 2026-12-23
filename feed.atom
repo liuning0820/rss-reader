@@ -2,10 +2,70 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://liuning0820.github.io/rss-reader/index.html</id>
     <title>RSS Feed Reader</title>
-    <updated>2026-12-22T18:44:28.375Z</updated>
+    <updated>2026-12-23T00:08:13.262Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://liuning0820.github.io/rss-reader/index.html"/>
     <link rel="self" href="https://liuning0820.github.io/rss-reader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI]]></title>
+        <id>c555e402a3d99a45a136bd93eb21cb03724109c9</id>
+        <link href="https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/"/>
+        <updated>2026-12-22T23:26:22.000Z</updated>
+        <summary type="html"><![CDATA[Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required.]]></summary>
+        <author>
+            <name>Youzhi Luo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock]]></title>
+        <id>daa8192ae654f241568accfccf9384e738626334</id>
+        <link href="https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/"/>
+        <updated>2026-12-22T23:03:22.000Z</updated>
+        <summary type="html"><![CDATA[Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it delivered for customers.]]></summary>
+        <author>
+            <name>Leen Alattas</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock]]></title>
+        <id>0fdb8132872036cdb35b241e4701db22affd4135</id>
+        <link href="https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/"/>
+        <updated>2026-12-22T22:45:37.000Z</updated>
+        <summary type="html"><![CDATA[Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full observability.]]></summary>
+        <author>
+            <name>Gautam Kottur</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore]]></title>
+        <id>1a39be9fc9fe87695e8b45abd2d8c4797a31501e</id>
+        <link href="https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/"/>
+        <updated>2026-12-22T21:40:14.000Z</updated>
+        <summary type="html"><![CDATA[The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's policy document, which authoring decisions it makes, and how the wording of a rule shapes the policy you get.]]></summary>
+        <author>
+            <name>Rui Dong</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge]]></title>
+        <id>e4018eeac353e82a4fc4e83ebef2ac1c030d3520</id>
+        <link href="https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/"/>
+        <updated>2026-12-22T19:42:53.000Z</updated>
+        <summary type="html"><![CDATA[Code LLMs do well on languages common in public data and poorly on those that aren't. This post covers a joint AWS and SAP engagement that post-trained Amazon Nova 2 Lite for ABAP and the SAP Ariba codebase using a two-stage continued pre-training and supervised fine-tuning recipe, with execution-based evaluation on a live SAP system.]]></summary>
+        <author>
+            <name>Bingchen Liu</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Build agentic workflows for in-house legal teams with AWS Quick and Harvey]]></title>
+        <id>6e8b3b59873c4d5a895d8626c98bcd10d7c7daf1</id>
+        <link href="https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/"/>
+        <updated>2026-12-22T19:38:45.000Z</updated>
+        <summary type="html"><![CDATA[Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two agentic workflows, a cross-border tax memo and a clause review across agreements, then save the process as a reusable Skill.]]></summary>
+        <author>
+            <name>Emily Brodman</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore]]></title>
         <id>0cbe085791fbf9eef9736b28baccb2c138a030f4</id>

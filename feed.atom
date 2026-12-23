@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://liuning0820.github.io/rss-reader/index.html</id>
     <title>RSS Feed Reader</title>
-    <updated>2026-12-23T08:18:29.084Z</updated>
+    <updated>2026-12-23T17:00:00.015Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://liuning0820.github.io/rss-reader/index.html"/>
     <link rel="self" href="https://liuning0820.github.io/rss-reader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Centralize your dashboards in AWS Quick with agentic BI migration]]></title>
+        <id>ae039921a6b38b3a66b537ca2038c918b3e9bbe6</id>
+        <link href="https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/"/>
+        <updated>2026-12-23T16:21:50.000Z</updated>
+        <summary type="html"><![CDATA[BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish.]]></summary>
+        <author>
+            <name>Kevin Page</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI]]></title>
         <id>c555e402a3d99a45a136bd93eb21cb03724109c9</id>

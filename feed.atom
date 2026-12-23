@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://liuning0820.github.io/rss-reader/index.html</id>
     <title>RSS Feed Reader</title>
-    <updated>2026-12-23T17:00:00.015Z</updated>
+    <updated>2026-12-23T22:33:34.310Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://liuning0820.github.io/rss-reader/index.html"/>
     <link rel="self" href="https://liuning0820.github.io/rss-reader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI]]></title>
+        <id>c7317fdd04e692e5e911db87d387b3f54afe5bcd</id>
+        <link href="https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/"/>
+        <updated>2026-12-23T21:52:19.000Z</updated>
+        <summary type="html"><![CDATA[A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal "second brain" that runs on your calendar and email and an app built and published in a single session.]]></summary>
+        <author>
+            <name>Rhid Wagley</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Centralize your dashboards in AWS Quick with agentic BI migration]]></title>
         <id>ae039921a6b38b3a66b537ca2038c918b3e9bbe6</id>
@@ -784,16 +794,6 @@
         <summary type="html"><![CDATA[View on sreweekly.com A message from our sponsor, incident.io: Your agent is only as useful as the tools it can reach, and only as safe as the limits you set. Join incident.io’s engineering team for an Extensions showcase. We’ll build a skill live, watch it run, and safely deploy. Register Now → Precautionary incidents give […]]]></summary>
         <author>
             <name>lex</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Introducing the Amazon Bedrock Trusted Access API with Anthropic’s Enterprise Frontier Safeguards and Enterprise Data Controls]]></title>
-        <id>76b2285b501c3518d9f413fc227aa9b97a5e6b72</id>
-        <link href="https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/"/>
-        <updated>2026-11-24T05:01:14.000Z</updated>
-        <summary type="html"><![CDATA[Amazon Bedrock now offers a trusted access program API: one place to discover, request, and enroll in model provider programs. The first two offerings, in public preview, are Anthropic's Enterprise Frontier Safeguards (EFS) and Enterprise Data Controls (EDC), which give you control over your data when you use Claude Fable models.]]></summary>
-        <author>
-            <name>Dani Mitchell</name>
         </author>
     </entry>
 </feed>

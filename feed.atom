@@ -2,10 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://liuning0820.github.io/rss-reader/index.html</id>
     <title>RSS Feed Reader</title>
-    <updated>2026-12-23T22:33:34.310Z</updated>
+    <updated>2026-12-24T04:52:22.678Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://liuning0820.github.io/rss-reader/index.html"/>
     <link rel="self" href="https://liuning0820.github.io/rss-reader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore]]></title>
+        <id>d2b1ee129f23d5b8f96626300f1e9ac290adc6ec</id>
+        <link href="https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"/>
+        <updated>2026-12-24T01:38:04.000Z</updated>
+        <summary type="html"><![CDATA[Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.]]></summary>
+        <author>
+            <name>Dhanil Parwani</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick]]></title>
+        <id>56b2b33d59216eca0aefce56696c16d63d7baf3a</id>
+        <link href="https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/"/>
+        <updated>2026-12-23T23:54:25.000Z</updated>
+        <summary type="html"><![CDATA[HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.]]></summary>
+        <author>
+            <name>Ritesh Chaman</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI]]></title>
         <id>c7317fdd04e692e5e911db87d387b3f54afe5bcd</id>

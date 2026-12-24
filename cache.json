@@ -3,7 +3,7 @@
     {
       "title": "Chris Swan's Weblog",
       "feedUrl": "https://blog.thestateofme.com/feed/",
-      "siteUrl": "http://blog.thestateofme.com",
+      "siteUrl": "https://blog.thestateofme.com",
       "articles": [
         {
           "id": "https://blog.thestateofme.com/?p=7128",
@@ -85,6 +85,26 @@
       "feedUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
       "siteUrl": "https://aws.amazon.com/blogs/machine-learning/",
       "articles": [
+        {
+          "id": "d2b1ee129f23d5b8f96626300f1e9ac290adc6ec",
+          "author": "Dhanil Parwani",
+          "description": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
+          "link": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+          "publishedOn": "2026-12-24T01:38:04.000Z",
+          "wordCount": 48781,
+          "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22430-featured-image-1121x630.png"
+        },
+        {
+          "id": "56b2b33d59216eca0aefce56696c16d63d7baf3a",
+          "author": "Ritesh Chaman",
+          "description": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.",
+          "link": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+          "publishedOn": "2026-12-23T23:54:25.000Z",
+          "wordCount": 48187,
+          "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-21543-featured-image-1121x630.png"
+        },
         {
           "id": "c7317fdd04e692e5e911db87d387b3f54afe5bcd",
           "author": "Rhid Wagley",

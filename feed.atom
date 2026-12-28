@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://liuning0820.github.io/rss-reader/index.html</id>
     <title>RSS Feed Reader</title>
-    <updated>2026-12-28T04:46:27.906Z</updated>
+    <updated>2026-12-28T15:33:59.920Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://liuning0820.github.io/rss-reader/index.html"/>
     <link rel="self" href="https://liuning0820.github.io/rss-reader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[SRE Weekly Issue #549]]></title>
+        <id>https://sreweekly.com/?p=1869</id>
+        <link href="https://sreweekly.com/sre-weekly-issue-549/"/>
+        <updated>2026-12-28T05:03:52.000Z</updated>
+        <summary type="html"><![CDATA[View on sreweekly.com A message from our sponsor, incident.io: Security incidents are up, and so is the toll on responders: Out-of-hours work: about half of responders Two incidents in one day: 38%, up from 18% Incidents take 20% of responders’ work week Read the report → Every Incident Adds a Process. No Incident Ever Removes […]]]></summary>
+        <author>
+            <name>lex</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore]]></title>
         <id>d2b1ee129f23d5b8f96626300f1e9ac290adc6ec</id>

@@ -3,7 +3,7 @@
     {
       "title": "Chris Swan's Weblog",
       "feedUrl": "https://blog.thestateofme.com/feed/",
-      "siteUrl": "https://blog.thestateofme.com",
+      "siteUrl": "http://blog.thestateofme.com",
       "articles": [
         {
           "id": "https://blog.thestateofme.com/?p=7128",
@@ -32,6 +32,16 @@
       "feedUrl": "http://sreweekly.com/feed/",
       "siteUrl": "https://sreweekly.com",
       "articles": [
+        {
+          "id": "https://sreweekly.com/?p=1869",
+          "author": "lex",
+          "description": "View on sreweekly.com A message from our sponsor, incident.io: Security incidents are up, and so is the toll on responders: Out-of-hours work: about half of responders Two incidents in one day: 38%, up from 18% Incidents take 20% of responders’ work week Read the report → Every Incident Adds a Process. No Incident Ever Removes […]",
+          "link": "https://sreweekly.com/sre-weekly-issue-549/",
+          "publishedOn": "2026-12-28T05:03:52.000Z",
+          "wordCount": 1059,
+          "title": "SRE Weekly Issue #549",
+          "imageUrl": null
+        },
         {
           "id": "https://sreweekly.com/?p=1866",
           "author": "lex",

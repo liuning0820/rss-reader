@@ -2,10 +2,40 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://liuning0820.github.io/rss-reader/index.html</id>
     <title>RSS Feed Reader</title>
-    <updated>2026-12-28T15:33:59.920Z</updated>
+    <updated>2026-12-29T00:25:57.629Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://liuning0820.github.io/rss-reader/index.html"/>
     <link rel="self" href="https://liuning0820.github.io/rss-reader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore]]></title>
+        <id>aebeae7c3ff6ef67e839929da8c8ff87fcdf28a5</id>
+        <link href="https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/"/>
+        <updated>2026-12-28T18:05:17.000Z</updated>
+        <summary type="html"><![CDATA[How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.]]></summary>
+        <author>
+            <name>Dan DeLauro</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Introducing Amazon Bedrock Managed Agents for OpenAI (preview)]]></title>
+        <id>c12ad4cab0d4df674a3a43c01495e2e58ae33d59</id>
+        <link href="https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"/>
+        <updated>2026-12-28T17:08:11.000Z</updated>
+        <summary type="html"><![CDATA[Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.]]></summary>
+        <author>
+            <name>Fahad Ahmed</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock]]></title>
+        <id>31e0c91479e54bf1b6601c502e423e77f7c7cd9d</id>
+        <link href="https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/"/>
+        <updated>2026-12-28T16:30:45.000Z</updated>
+        <summary type="html"><![CDATA[Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.]]></summary>
+        <author>
+            <name>Vishal Karlupia</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[SRE Weekly Issue #549]]></title>
         <id>https://sreweekly.com/?p=1869</id>

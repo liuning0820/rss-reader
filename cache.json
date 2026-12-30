@@ -86,6 +86,36 @@
       "siteUrl": "https://aws.amazon.com/blogs/machine-learning/",
       "articles": [
         {
+          "id": "212f2d7e3a9d27d0fc3e653e97c0a37c6a0b06bc",
+          "author": "Prachi Doshi",
+          "description": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how New Math Data built the MCP server.",
+          "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+          "publishedOn": "2026-12-30T19:26:23.000Z",
+          "wordCount": 47918,
+          "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22316-featured-image-1121x630.png"
+        },
+        {
+          "id": "d648ddeb83fbe3c5786c464d7e5c9f1eb1217d2e",
+          "author": "Utsav Shah",
+          "description": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowledge Bases that non-technical teams own.",
+          "link": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+          "publishedOn": "2026-12-30T16:32:47.000Z",
+          "wordCount": 47754,
+          "title": "Dropbox transforms product launch process with AWS Quick",
+          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-20940-featured-image-1121x630.png"
+        },
+        {
+          "id": "e6f6b605727709f33d22e0a1f7cd0edffde60c4a",
+          "author": "Makendran Gunasekaran",
+          "description": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon. See how a consultant uses AWS Quick each week, what beginners built, and how to start with the free web version and the self-paced workshop.",
+          "link": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+          "publishedOn": "2026-12-30T16:30:52.000Z",
+          "wordCount": 47781,
+          "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+          "imageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/18/ML-22655-featured-image-1121x630.png"
+        },
+        {
           "id": "1f49902c3d3bfeaab846ce7daf8585d99b8d23a4",
           "author": "Sabine Khan",
           "description": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can find, trust, and reuse what already exists.",

@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://liuning0820.github.io/rss-reader/index.html</id>
     <title>RSS Feed Reader</title>
-    <updated>2026-12-30T20:32:10.530Z</updated>
+    <updated>2026-12-31T02:07:35.539Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://liuning0820.github.io/rss-reader/index.html"/>
     <link rel="self" href="https://liuning0820.github.io/rss-reader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters]]></title>
+        <id>0910bd8fd98f74d154e7cdaa2e648b43947fcea8</id>
+        <link href="https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/"/>
+        <updated>2026-12-30T23:30:18.000Z</updated>
+        <summary type="html"><![CDATA[Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one.]]></summary>
+        <author>
+            <name>Ayush Kumar</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How Senpex built a logistics MCP server on Amazon Bedrock AgentCore]]></title>
         <id>212f2d7e3a9d27d0fc3e653e97c0a37c6a0b06bc</id>
